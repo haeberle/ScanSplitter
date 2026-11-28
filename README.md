@@ -22,6 +22,16 @@ Drop a scan containing multiple photos and get individual, correctly-oriented im
 
 ## Quick Start
 
+## Raspberry Pi and OneDrive extension
+
+- **V8 detection** uses image-splitter's corner detection to find and straighten photos.
+- **Direct scanner import** opens scans from a configured Raspberry Pi folder in Quick Mode and Projects.
+- **Date-based exports** organize photos under `YYYY/MM` or `unbekannt` for undated photos. Project exports include all crops and can generate a separate manifest for each export.
+- **OneDrive delivery** uses rclone to sync exported photos and archive original scans. Local cleanup removes files from the Pi only.
+- **Docker Compose and Caddy** support separate user profiles with their own logins and folders.
+
+See the [Raspberry Pi and OneDrive deployment guide](docs/raspberry-pi-scansplitter-v8.md) for installation and configuration.
+
 **One-time setup** - Install [uv](https://docs.astral.sh/uv/):
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
